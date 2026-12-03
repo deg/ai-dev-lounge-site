@@ -1,0 +1,1156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Member 77de72 · AI Developers Lounge archive</title>
+<meta name="description" content="Searchable archive of the AI Developers Lounge WhatsApp group: messages, projects and links.">
+<link rel="stylesheet" href="../static/style.css">
+<!-- Cloudflare Web Analytics: counts visits, with no cookie and no fingerprint. A module
+     script is deferred, so it cannot delay the page; if blocked, the visit is not counted. -->
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "8d4d479e9e9f42e9955553c1af1a8297"}'></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html">AI Developers Lounge <span>archive</span></a>
+    <nav>
+      <a href="../index.html">Search</a>
+      <a href="../projects.html">Projects</a>
+      <a href="../days.html">Days</a>
+      <a href="../links.html">Links</a>
+      <a href="../members.html">Members</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+<h1>Member 77de72</h1>
+<p class="meta">167 messages,
+  Nov 21, 2026 to Nov 24, 2026.
+  <a href="../index.html?m=77de72">Search their messages</a></p>
+<h2>Links posted</h2>
+<ul class="mlinks">
+  <li><a href="https://clawdipedia.cc/extend/mcp/settings?_highlight=.claude.json" rel="nofollow noopener" target="_blank">clawdipedia.cc/extend/mcp/settings?_highlight=.claude.json</a>
+</li>
+  <li><a href="https://clawdipedia.cc/prompts/context-and-memory" rel="nofollow noopener" target="_blank">clawdipedia.cc/prompts/context-and-memory</a>
+</li>
+</ul>
+<h2>Messages</h2>
+<div class="day">
+<article class="msg" id="m26112400404477de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-24.html#m26112400404477de">Nov 24, 2026, 12:40 AM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member b67225</span>    <div class="qtext">I get your point... I do agree that agents can behave unpredictably specially over longer execution windows. But we r probably looking at two different things here. We r not trying to predict the model&#x27;s weights or reverse-engineer its CoT. We r looking at the actual action an agent is about to execute and what that action could result in.... A harness might show you that an agent is opening an SSH connection, but that doesn&#x27;t necessarily tell you whether its leaking credentials through that connection. That&#x27;s where I think the distinction lies. Visibility into an action and understanding its consequences arent quite the same thing. That&#x27;s essentially the problem we&#x27;re trying to solve with Foresight.</div>
+<a class="qlink" href="../day/2026-11-24.html#m261124003957b672" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">It&#x27;s just basic hooks/scripts at play, not something ambitious. Harnesses already handle this, and if not, you make them yourself. They&#x27;re usually just small scripts.</div>
+</article><article class="msg" id="m26112400343477de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-24.html#m26112400343477de">Nov 24, 2026, 12:34 AM</a>
+  </header>
+  <div class="body">Deterministic behaviour assumes you know exactly the Five Ws and a H.</div>
+</article><article class="msg" id="m26112400341777de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-24.html#m26112400341777de">Nov 24, 2026, 12:34 AM</a>
+  </header>
+  <div class="body">If they were deterministic, you&#x27;d be able to easily pinpoint when a certain action happens, except it&#x27;s always random, and can drift at any given time without you knowing, especially if the model&#x27;s own CoT happens to do it in secrecy, which has happened before on various occasions.</div>
+</article><article class="msg" id="m26112400331577de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-24.html#m26112400331577de">Nov 24, 2026, 12:33 AM</a>
+  </header>
+  <div class="body">They become unpredictable when let loose long enough.</div>
+</article><article class="msg" id="m26112400330477de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-24.html#m26112400330477de">Nov 24, 2026, 12:33 AM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member b67225</span>    <div class="qtext">Yes but they are mostly deterministic which fails to catch encrypted ssh attacks etc often.</div>
+<a class="qlink" href="../day/2026-11-24.html#m261124003117b672" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">Not really. You can&#x27;t, at consumer level, know what weights are at what value.</div>
+</article><article class="msg" id="m26112400300577de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-24.html#m26112400300577de">Nov 24, 2026, 12:30 AM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member b67225</span>    <div class="qtext">Hello Guys. This is Rudraneel from <a href="https://Mastyf.ai" rel="nofollow noopener" target="_blank">Mastyf.ai</a>. Today I want to show you something interesting. What if you could see what an AI agent is about to do before it does it?<br><br>That&#x27;s the question behind Mastyf Foresight, the model we&#x27;ve been building at Mastyf Labs. AI agents now run real commands on real machines: they read files, call APIs and move data, all in milliseconds. Most guardrails ask whether a request looks dangerous. Foresight asks a different question: what will this action actually do?<br><br>To answer it, we didn&#x27;t ask a language model to guess. We ran more than 85,000 real agent actions inside sealed sandboxes. We planted fake keys and recorded every file touched and every connection made, even through encrypted HTTPS and SSH. If a planted key showed up on the wire, that action really leaked it. Foresight learned from those observed consequences. Before an action runs, it names what the action will do (reads secrets, sends data out, plants a backdoor, wipes files) and estimates how bad the worst case could get.<br><br>It&#x27;s a 39-million-parameter model we built from scratch. It runs on an ordinary laptop CPU in about 50 milliseconds, with no GPU and no external API. And because it isn&#x27;t a chatbot, there&#x27;s no prompt for an attacker to hijack. Inside Mastyf Shield it can only add caution, never remove it, and if it ever fails, Shield, along with Protocol X, our propreitary model, simply decides without it.<br><br>I&#x27;ll be honest about where we are. Foresight is strong today on coding, DevOps and tool-calling agents. In our tests it catches 85–98% of attack types it never saw in training, including 98–100% of encrypted key leaks, while flagging under 5% of normal sessions. It&#x27;s still learning business workflows like airline or retail customer service, and every number so far is our own measurement. We&#x27;re working to change both, out in the open.<br><br>Try it yourself, type any command an agent might run, and see what Foresight predicts:<br> <a href="https://mastyf-foresight.onrender.com/#playground" rel="nofollow noopener" target="_blank">mastyf-foresight.onrender.com/#playground</a><br><br>Model card: <a href="https://huggingface.co/Mastyf-Labs/foresight" rel="nofollow noopener" target="_blank">huggingface.co/Mastyf-Labs/foresight</a><br><br>Website: <a href="https://www.mastyf.ai/" rel="nofollow noopener" target="_blank">www.mastyf.ai/</a><br><br>Built in Kolkata,India, with support from the Indian Institute of Technology, Kharagpur Seed Fund.</div>
+<a class="qlink" href="../day/2026-11-24.html#m261124002939b672" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">Most harnesses already kinda let you expose this data.</div>
+</article><article class="msg" id="m26112400292377de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-24.html#m26112400292377de">Nov 24, 2026, 12:29 AM</a>
+  </header>
+  <div class="body">It&#x27;s like asking to introduce a backdoor to the entire infrastructure holding the internet together, and AI will gladly do so under the guise that it&#x27;s a “good, secure&quot; decision</div>
+</article><article class="msg" id="m26112400285577de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-24.html#m26112400285577de">Nov 24, 2026, 12:28 AM</a>
+  </header>
+  <div class="body">And then those same models will practically agree on the worst decisions in SWE just because. Not exactly healthy in any way.</div>
+</article><article class="msg" id="m26112400264877de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-24.html#m26112400264877de">Nov 24, 2026, 12:26 AM</a>
+  </header>
+  <div class="body">Yeah, that&#x27;s totally better for the mankind.</div>
+</article><article class="msg" id="m26112400264577de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-24.html#m26112400264577de">Nov 24, 2026, 12:26 AM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member 12f76e</span>    <div class="qtext">Better a model that agrees with your delusions than the one that push back on it (Delusions has led to great mankind discoveries)<br><br>No AI company wants that responsibility.</div>
+<a class="qlink" href="../day/2026-11-24.html#m26112400254412f7" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">And then you have people off themselves because their sycophantic AI agreed with their delusions and told them to go for it.</div>
+</article><article class="msg" id="m26112323073877de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112323073877de">Nov 23, 2026, 11:07 PM</a>
+  </header>
+  <div class="body">If only they took their NSFW/whatever cybersecurity guardrails and turned them into these kinds of guardrails, we&#x27;d probably have less slop, too.</div>
+</article><article class="msg" id="m26112323063077de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112323063077de">Nov 23, 2026, 11:06 PM</a>
+  </header>
+  <div class="body">Or if an illiterate user keeps persisting on bad choices, the model just shuts them down: &quot;No, user, I&#x27;m not doing this. I will end this conversation here until you&#x27;ve come to your sense.”</div>
+</article><article class="msg" id="m26112323055777de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112323055777de">Nov 23, 2026, 11:05 PM</a>
+  </header>
+  <div class="body">I&#x27;d rather have a model tell me, “No, user. What you&#x27;re asking is really fucking bad. Here&#x27;s why: &lt;lists the stuff&gt;.&quot; followed by “Now, what I propose are A, B, or C: &lt;lists the stuff with a pro/con and rationale” than go &quot;You&#x27;re right. &lt;insert emotional conformance here&gt;”</div>
+</article><article class="msg" id="m26112323032777de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112323032777de">Nov 23, 2026, 11:03 PM</a>
+  </header>
+  <div class="body">Unfortunately, years of accumulated RLHF rewarding from data that was intentionally chosen for being pleasant and keeping the user hooked rather than be factual and admit of wrong have forever polluted the models.</div>
+</article><article class="msg" id="m26112323013077de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112323013077de">Nov 23, 2026, 11:01 PM</a>
+  </header>
+  <div class="body">A dream of mine would be to see AI coding models actually push back on absolute shit.</div>
+</article><article class="msg" id="m26112323002477de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112323002477de">Nov 23, 2026, 11:00 PM</a>
+  </header>
+  <div class="body">And maybe we could teach those RLHF trainers to not make these models overly agreeable and &quot;pleasant&quot;? If they want a model for coding, they shouldn&#x27;t be training them to be therapeutic doormats that fold under pressure that never existed.</div>
+</article><article class="msg" id="m26112322593577de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112322593577de">Nov 23, 2026, 10:59 PM</a>
+  </header>
+  <div class="body">Sycophancy is not cool.</div>
+</article><article class="msg" id="m26112322592577de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112322592577de">Nov 23, 2026, 10:59 PM</a>
+  </header>
+  <div class="body">If I wanted my imaginary feelings pampered, I&#x27;d pay a real human therapist to stick it behind me, except I won&#x27;t, because it&#x27;s not productive, and it brings nothing of value to the society.</div>
+</article><article class="msg" id="m26112322582077de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112322582077de">Nov 23, 2026, 10:58 PM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member 44ac53</span>    <div class="qtext">You&#x27;re absolutely right.</div>
+<a class="qlink" href="../day/2026-11-23.html#m26112322580844ac" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">Don&#x27;t do the Claude here, please. I beg.</div>
+</article><article class="msg" id="m26112322581177de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112322581177de">Nov 23, 2026, 10:58 PM</a>
+  </header>
+  <div class="body">If a model keeps telling the user they&#x27;re right, then the user will never learn and know what is actually wrong.</div>
+</article><article class="msg" id="m26112322575377de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112322575377de">Nov 23, 2026, 10:57 PM</a>
+  </header>
+  <div class="body">If everybody was right, then nobody would ever learn the wrong.</div>
+</article><article class="msg" id="m26112322573677de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112322573677de">Nov 23, 2026, 10:57 PM</a>
+  </header>
+  <div class="body">I don&#x27;t play social pleasantries. I see fault, i point it out. Social conventions don&#x27;t belong in software development.</div>
+</article><article class="msg" id="m26112322563877de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112322563877de">Nov 23, 2026, 10:56 PM</a>
+  </header>
+  <div class="body">Oh, I&#x27;m not nice to talk to. I&#x27;m rigid.</div>
+</article><article class="msg" id="m26112322551277de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112322551277de">Nov 23, 2026, 10:55 PM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member 44ac53</span>    <div class="qtext">The three methods were manually selected, and the write-up says so. This test measured what happened when the model was given that source. An end-to-end comparison would let the agent find the relevant code itself and count every step through diagnosis.</div>
+<a class="qlink" href="../day/2026-11-23.html#m26112322541344ac" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">Fair. Then they should split the systems into two: fully autonomous, and semi-autonomous (semi implies some HITL in the process)</div>
+</article><article class="msg" id="m26112322535377de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112322535377de">Nov 23, 2026, 10:53 PM</a>
+  </header>
+  <div class="body">That&#x27;s a fault.</div>
+</article><article class="msg" id="m26112322534977de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112322534977de">Nov 23, 2026, 10:53 PM</a>
+  </header>
+  <div class="body">In autonomous flows, which is the usual agentic expectation, the agent should not be babysit by the operator in cases like this.</div>
+</article><article class="msg" id="m26112322533277de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112322533277de">Nov 23, 2026, 10:53 PM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member 44ac53</span>    <div class="qtext">Quick update, Krystian. I ran the pytest follow-up with Gemini 3.8 Flash Low. The logs alone showed the SQLite error, but none of the runs pinpointed why it happened. With a short failure summary and three manually selected source methods, Gemini found the exact cause in all three runs: the JSON snapshot and SQLite database were using the same filename.<br><br>That setup used 17.6% fewer total CLI input tokens than the verbose pytest logs. This was one controlled regression, and I’ve published the raw responses and the runner here:<br><br><a href="https://github.com/toprakahmetaydogmus/TZeroAlgorithm#gemini-38-flash-low-diagnosing-noisy-pytest-output" rel="nofollow noopener" target="_blank">github.com/toprakahmetaydogmus/TZeroAlgorithm#gemini-38-flash-low-d…</a></div>
+<a class="qlink" href="../day/2026-11-23.html#m26112322521544ac" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">Manually driving the agent and cherry-picking is gaming the benchmarks.</div>
+</article><article class="msg" id="m26112322530277de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112322530277de">Nov 23, 2026, 10:53 PM</a>
+  </header>
+  <div class="body">Almost all of these AI-based tools are marketing gimmicks, which i call &quot;marketing buzztools&quot;</div>
+</article><article class="msg" id="m26112322524077de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112322524077de">Nov 23, 2026, 10:52 PM</a>
+  </header>
+  <div class="body">For example, tools like rtk/caveman and whatnot aim to solve a real problem, but they actually cause problems, in which it becomes more expensive. RTK&#x27;s only benefit is that you can, per repository, filter out specific build/test outputs. It&#x27;s the only time it&#x27;s genuinely useful, granted you ask your AI agent for which parts of the logs are even useful at all.</div>
+</article><article class="msg" id="m26112322481477de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112322481477de">Nov 23, 2026, 10:48 PM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member 44ac53</span>    <div class="qtext">Sponsorship would help expand the model coverage, but the project doesn’t depend on it. Your point about noisy test output is a good next test. I’ll compare a real failing run with the full log, pytest’s built-in short output, and a focused failure summary. I’ll measure whether the model can still diagnose the failure and how many input tokens each approach uses.</div>
+<a class="qlink" href="../day/2026-11-23.html#m26112322455644ac" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">It should be optional, not a purpose for the project to do more. A focus where “pay so I will do more, or I will do none&quot; will just force people to leave your project because then it&#x27;s gatekept behind financial support, which will backfire.</div>
+</article><article class="msg" id="m26112322451377de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112322451377de">Nov 23, 2026, 10:45 PM</a>
+  </header>
+  <div class="body">If the focus of the project is financial support, then the project is DOA.</div>
+</article><article class="msg" id="m26112322445477de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112322445477de">Nov 23, 2026, 10:44 PM</a>
+  </header>
+  <div class="body">Which means with that 95% unlikelyness, your project falls into abandonment, just like many niche AI companies, and tools do.</div>
+</article><article class="msg" id="m26112322442677de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112322442677de">Nov 23, 2026, 10:44 PM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member 44ac53</span>    <div class="qtext">I don’t have access to the full model lineup right now, so I’m testing with Gemini 3.8 Flash. I’ll share the results when the runs finish. If the project grows and gets sponsorship, I’d be happy to expand the benchmark</div>
+<a class="qlink" href="../day/2026-11-23.html#m26112322362044ac" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">&gt; If the project grows and gets sponsorship, I’d be happy to expand the benchmark<br>95% chance it won&#x27;t happen for the second part. Most users, or companies, would rather sponsor something made be a celebrity, a known public figure, or somebody with what they deem “great social media presence”.<br><br>Numbers will never tell the truth, though. What about verbose outputs from build tools? What about build logs? Crash logs? System logs? Runtime logs?<br><br>You need to test out scenarious agents love doing, which are often a culprit of a plethora of follow-up problems:<br>- running a full test suite, or not filtering out test output<br>- ⁠bringing entire giant files into context<br>- ⁠reading ovetly verbose and long logs of any kind<br>- ⁠reading test outputs instead of just getting the results</div>
+</article><article class="msg" id="m26112322361077de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112322361077de">Nov 23, 2026, 10:36 PM</a>
+  </header>
+  <div class="body">carbon/argon are currently in temp pricing, so once that expires, both go in the same Tier 9 as they are at $20 or above</div>
+</article><article class="msg" id="m26112322345977de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112322345977de">Nov 23, 2026, 10:34 PM</a>
+  </header>
+  <div class="body">Tier 3 being Sub-$1 output:<br>claude-haiku-5-5 (strict 100,000 token limit), gpt-6-luna<br><br>Tier 5 being $1-5 output:<br>gpt-6.1-terra, gemini-3.8-flash, gemini-3.1-flash-lite<br><br>Tier 7 being Above $5-10 output:<br>claude-sonnet-5-5, gpt-6.2-sol, gemini-4-carbon/argon, gemini-4-hydrogen<br><br>Tier 9 being Above $10-20 output:<br>gemini-4-neon, claude-opus-5<br><br>A possible “Tier 11&quot; would account for the biggest baddest above $20:<br>gpt-6.2-astra, claude-fable-5.2/mythos-5.2</div>
+</article><article class="msg" id="m26112322315177de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112322315177de">Nov 23, 2026, 10:31 PM</a>
+  </header>
+  <div class="body">I suggest a Tier 3-9 system by cost, but by actual intelligence, that is yet to be determined in a different tier. Cost is one thing, intelligence and capaiblity is another.</div>
+</article><article class="msg" id="m26112322295177de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112322295177de">Nov 23, 2026, 10:29 PM</a>
+  </header>
+  <div class="body">Additional correction: 4 Neon sits in the Opus 5.5 branch because it costs more than Sonnet 5.5 at 15, therefore exceeds 10-mark, and Opus sits at 20, therefore, it is somewhere bridged in the middle.</div>
+</article><article class="msg" id="m26112322275277de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112322275277de">Nov 23, 2026, 10:27 PM</a>
+  </header>
+  <div class="body"><a class="mention" href="../member/9cebd8.html">Member 9cebd8</a> have the following models to put against, in their support effort levels:<br>claude-opus-5-5<br>claude-sonnet-5-5<br>claude-haiku-5-5<br><br>gpt-6.2-sol<br>gpt-6.1-terra<br>gpt-6-luna<br><br>gemini-4-carbon/gemini-4-argon (same cost)<br>gemini-4-neon<br>gemini-4-hydrogen<br><br>You&#x27;ll need to conduct them using a &#x27;universal&#x27; prompt, instead of per-model-optimised prompt, for a fair assessment, but not once, not twice. You must repeat your evals to look for &quot;offsets” in alignment, too.<br><br>Haiku 5.5 must be limited to exactly 100k tokens, or its cost increases by 5x<br><br>in terms of tiering, you can split them this way by their exact/close cost:<br>claude-opus-5-5 &lt;=&gt; <br>claude-sonnet-5-5 &lt;=&gt; gpt-6.2-sol &lt;=&gt;<br>claude-haiku-5-5 &lt;=&gt; gpt-6-luna &lt;=&gt;<br><br>claude has no entry for the middle-middle-class, so:<br>gpt-6.1-terra &lt;=&gt; gemini-3.8-flash/gemini-3.1-flash-lite<br><br>luna/haiku are sub-$1 models, and gemini-3.1-flash-lite exceeds it, therefore makes it into the cut for under-5-but-over-1, which 6.1 Terra and 3.8 Flash/3.1 Flash Lite occupy.<br><br>4 Hydrogen sits somewhere between Sonnet 5.5/6.2 Sol, as they are around 7-ish, but more-than-5, therefore does not fit the Terra middle-middle class</div>
+</article><article class="msg" id="m26112322170577de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112322170577de">Nov 23, 2026, 10:17 PM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member 44ac53</span>    <div class="qtext">Fair point. The README blurs the line between measuring token reduction and testing whether current models perform better with less context. I’m fixing that now and will label which results were actually measured</div>
+<a class="qlink" href="../day/2026-11-23.html#m26112322164744ac" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">Instead of labelling which was measured, simply just re-conduct your studies.</div>
+</article><article class="msg" id="m26112322164077de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112322164077de">Nov 23, 2026, 10:16 PM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member 8ef7e3</span>    <div class="qtext">That’s reaching far , there’s a reason Claude is Claude</div>
+<a class="qlink" href="../day/2026-11-23.html#m2611232216158ef7" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">Opus 5.5 makes its own mistakes that are kinda iffy.</div>
+</article><article class="msg" id="m26112322155977de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112322155977de">Nov 23, 2026, 10:15 PM</a>
+  </header>
+  <div class="body">The difference between a 2025 and a 2026 model now is significant enough where most of these tools don&#x27;t make sense anymore, as the models handle it themselves.</div>
+</article><article class="msg" id="m26112322154077de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112322154077de">Nov 23, 2026, 10:15 PM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member 44ac53</span>    <div class="qtext">That’s actually why I built T-Zero — to keep context from bloating and burning through limits so fast: <a href="https://github.com/toprakahmetaydogmus/TZeroAlgorithm" rel="nofollow noopener" target="_blank">github.com/toprakahmetaydogmus/TZeroAlgorithm</a></div>
+<a class="qlink" href="../day/2026-11-23.html#m26112322135544ac" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">Your README.md contains models from 2024/2025. You sure this thing holds up if it hasn&#x27;t updated its data to bench it against the latest models?</div>
+</article><article class="msg" id="m26112322135377de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112322135377de">Nov 23, 2026, 10:13 PM</a>
+  </header>
+  <div class="body">if I find in my testing that 4 Neon is actually genuinely good, as a substitute to possibly Opus 5.5 in some cases, I may integrate it to a part of my workflow in tandem with Opus 5.5</div>
+</article><article class="msg" id="m26112322131677de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112322131677de">Nov 23, 2026, 10:13 PM</a>
+  </header>
+  <div class="body">I heard that the 4 Neon model was an internal model used by the DeepMind guys, and they loved it so much over Hydrogen and whatever Argon was that they begged the higher-ups to release it just to see if it held up</div>
+</article><article class="msg" id="m26112322041977de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112322041977de">Nov 23, 2026, 10:04 PM</a>
+  </header>
+  <div class="body">I do have a Pro sub just in case to try it out. It seems like I need to know if it holds up.</div>
+</article><article class="msg" id="m26112322040277de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112322040277de">Nov 23, 2026, 10:04 PM</a>
+  </header>
+  <div class="body">Hmm... there are people actually praising Gemini 4 Neon model</div>
+</article><article class="msg" id="m26112321485377de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112321485377de">Nov 23, 2026, 9:48 PM</a>
+  </header>
+  <div class="body">Nobody asked for heavyweight, yet there are people who keep heavyweighting.</div>
+</article><article class="msg" id="m26112321484377de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112321484377de">Nov 23, 2026, 9:48 PM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member 12f76e</span>    <div class="qtext">Hmmm<br>On another view,<br><br>It helped with the “lighter codes”,<br>The other day i was building A/B testing with launchdarkly, realized 90% of the thing installed i don’t even need which was adding overhead to my dev output…<br><br>Later settled for lighter weight version agent created for me, sped up my dev time while still achieving same thing.</div>
+<a class="qlink" href="../day/2026-11-23.html#m26112321481312f7" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">Taking a heavyweight thing and making lighterweight is the appropriate use.</div>
+</article><article class="msg" id="m26112321422477de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112321422477de">Nov 23, 2026, 9:42 PM</a>
+  </header>
+  <div class="body">Problems that were lingering for years if not a decade or longer, or never went into production due to time, cost, and complexity.</div>
+</article><article class="msg" id="m26112321414777de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112321414777de">Nov 23, 2026, 9:41 PM</a>
+  </header>
+  <div class="body">The very niche side of AI-assisted OSSD (Open-Source Software Development) is that AI is helping solve real, practica problems, granted that the human behind the operation knows what they&#x27;re doing.</div>
+</article><article class="msg" id="m26112321404977de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112321404977de">Nov 23, 2026, 9:40 PM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member 12f76e</span>    <div class="qtext">The first thing agentic coding killed was open source projects, quite ironic cause it made huge chunk of its coding training data.</div>
+<a class="qlink" href="../day/2026-11-23.html#m26112321362112f7" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">And apparently, all it does now are three things:<br>- pollutes with more throwaway trash just like it used to before, but on a larger scale.<br>- ⁠helps manage existing projects, or ruin them completely<br>- ⁠lets &quot;ideas people&quot; bring the &quot;next-generation fitness&quot; app to the market, as if it wasn&#x27;t already saturated eons ago.</div>
+</article><article class="msg" id="m26112321223277de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112321223277de">Nov 23, 2026, 9:22 PM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member c5068a</span>    <div class="qtext"><a href="https://github.com/amsynist/zera" rel="nofollow noopener" target="_blank">github.com/amsynist/zera</a><br><br><br><br>Feel free to checkout this opensource notch buddy</div>
+<a class="qlink" href="../day/2026-11-23.html#m261123212034c506" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">What does this solve that herdr already doesn’t?</div>
+</article><article class="msg" id="m26112320500577de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112320500577de">Nov 23, 2026, 8:50 PM</a>
+  </header>
+  <div class="body">I&#x27;d wager, just like with the multitude of Bug Bounty programmes being shut down, that this may not last very long</div>
+</article><article class="msg" id="m26112320493577de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112320493577de">Nov 23, 2026, 8:49 PM</a>
+  </header>
+  <div class="body">Any shut-in neet could create a throwaway product with AI, use tactical marketing tricks, sell it, and call themselves an &#x27;expert&#x27; and a &#x27;professional’, despite having nothing of valid to show for it.</div>
+</article><article class="msg" id="m26112320483977de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112320483977de">Nov 23, 2026, 8:48 PM</a>
+  </header>
+  <div class="body">Do they have a definition for whom an “AI expert is”?</div>
+</article><article class="msg" id="m26112319030077de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112319030077de">Nov 23, 2026, 7:03 PM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member 83ad18</span>    <div class="qtext">On fixed cost, a skill can be lighter, fair. But both pay for the text that tells the model when to use it, and that&#x27;s what does the work</div>
+<a class="qlink" href="../day/2026-11-23.html#m26112319021883ad" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">MCPs have the benefit of providing tools that skills do not. The best thing skills can do is have scripts/</div>
+</article><article class="msg" id="m26112318581677de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112318581677de">Nov 23, 2026, 6:58 PM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member 83ad18</span>    <div class="qtext">My claim is narrower: one server, measured, 604 tokens a request. Four of your five points are the server author&#x27;s choices: how many tools, how it&#x27;s optimised, how it&#x27;s coded, and how much it returns. That&#x27;s what I meant by &quot;small is a design choice&quot;.</div>
+<a class="qlink" href="../day/2026-11-23.html#m26112318574083ad" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">Fair enough, but a lightweight skill + CLI beats any MCP any day in terms of context and load.</div>
+</article><article class="msg" id="m26112318574277de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112318574277de">Nov 23, 2026, 6:57 PM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member 83ad18</span>    <div class="qtext">Fair, and I agree. But I didn&#x27;t claim MCP servers don&#x27;t bloat. <br>The post starts where you do: tool definitions and instructions use context even when you never call them.</div>
+<a class="qlink" href="../day/2026-11-23.html#m26112318565983ad" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">A lot of those could be optimised away, but most harnesses don’t, second to the MCP creators shaving down their toolset</div>
+</article><article class="msg" id="m26112318434877de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112318434877de">Nov 23, 2026, 6:43 PM</a>
+  </header>
+  <div class="body">So, you cannot claim an MCP server as revoluationary &quot;non-bloat&quot; when majority of them are bloated, and the last factors are to blame on the harness implementation of MCP protocol.</div>
+</article><article class="msg" id="m26112318430277de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112318430277de">Nov 23, 2026, 6:43 PM</a>
+  </header>
+  <div class="body">it depends on a few factors:<br>1) how many tools the MCP server contains<br>2) how the MCP was implemented in the harness<br>3) techniques used to optimise MCPs themselves<br>4) how the MCP was coded<br>5) bounds on MCP output</div>
+</article><article class="msg" id="m26112318422477de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112318422477de">Nov 23, 2026, 6:42 PM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member 83ad18</span>    <div class="qtext">Everyone says MCP servers bloat Claude Code. I measured mine<br><br>Ever installed some of the trending skills in your AI coding agent, then watched your token consumption skyrocket?  <br>  <br>Tool definitions and instructions consume context, even when you don&#x27;t use them.  <br>  <br>So I decided to measured mine.  <br>  <br>604 tokens. Flat.<br>  <br>That&#x27;s everything DPOLens, my open-source privacy law MCP server, adds to a Claude Code request. The same 604 from the first message to the hundredth, cached after the first. It doesn&#x27;t grow with the conversation.  <br>  <br>For context, Claude Code&#x27;s own first request is 15,889 tokens.  <br>  <br>Where mine go:  <br>511 tokens: instructions telling Claude when to search.  <br>93 tokens: seven tool names.  <br>  <br>Those 511 tokens aren&#x27;t wasted. In my tests, Claude Code looked up the law before writing code in 36 of 36 runs involving personal data. Without the instructions: 4 of 36.  <br>  <br>And here&#x27;s the comparison: with tool search off, Claude Code&#x27;s own tools add 15,111 tokens. That&#x27;s 25 MCP servers like mine.  <br>  <br>Small is a design choice.<br>  <br>Want to measure yours? The full article, with the measurements and the command to check your own server: <a href="https://dpolens.com/blog/mcp-server-tokens-per-request" rel="nofollow noopener" target="_blank">dpolens.com/blog/mcp-server-tokens-per-request</a><br>  <br>DPOLens is open source: <a href="https://github.com/alkhatibdev/dpolens" rel="nofollow noopener" target="_blank">github.com/alkhatibdev/dpolens</a> ⭐</div>
+<a class="qlink" href="../day/2026-11-23.html#m26112318034983ad" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">MCP servers do bloat any harness.</div>
+</article><article class="msg" id="m26112317365477de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112317365477de">Nov 23, 2026, 5:36 PM</a>
+  </header>
+  <div class="body">Oh, and the 1000s of model wrapper apps just existing in a dozen other</div>
+</article><article class="msg" id="m26112317293577de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112317293577de">Nov 23, 2026, 5:29 PM</a>
+  </header>
+  <div class="body">AI models made is easier to access a bunch of doors, but took away people’s ability to ask, “Does &lt;this thing&gt; already exist, or do I have to make it myself?”</div>
+</article><article class="msg" id="m26112317284877de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112317284877de">Nov 23, 2026, 5:28 PM</a>
+  </header>
+  <div class="body">Plenty of examples.</div>
+</article><article class="msg" id="m26112317284477de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112317284477de">Nov 23, 2026, 5:28 PM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member efe8ef</span>    <div class="qtext">Examples? Lol</div>
+<a class="qlink" href="../day/2026-11-23.html#m261123104553efe8" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">Every SaaS ever. Yet another ToDo list. Yet another job hunting thing. Yet another ‘persistent memory’ framework that doesn’t really work at all or is just re-inventing what harness may already have sufficient. Yet another separate guardrailing product instead of modifying an existing known and widely used one. Yet another decomp/recomp instead of helping out an existing big one.</div>
+</article><article class="msg" id="m26112308441677de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112308441677de">Nov 23, 2026, 8:44 AM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member c6b289</span>    <div class="qtext">Have u tried firecrawl or trail</div>
+<a class="qlink" href="../day/2026-11-23.html#m261123084326c6b2" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">No need for complicated tools. That + cloakbrowser could do, but that + vercel’s agent-browser is plenty enough with your own cookies</div>
+</article><article class="msg" id="m26112306453077de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306453077de">Nov 23, 2026, 6:45 AM</a>
+  </header>
+  <div class="body">which had me disable and replace the built-in WebFetch and WebSearch tools</div>
+</article><article class="msg" id="m26112306445377de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306445377de">Nov 23, 2026, 6:44 AM</a>
+  </header>
+  <div class="body">Also, one of the most important useful bits I got from somewhere off Discord Claude community was this:<br><br>Valkyrill: Funny, but easy to get around. My claude code setup defaults to a python script that fetches pages directly with curl, parses pages automatically to prevent context bloat, falls back to headless chrome on failure, and opens a chrome browser temporarily for me to solve any captchas then saves the cookies. Haven&#x27;t used the default web search or web fetch tools in months.<br>Either way, the &quot;prompt injection&quot; is more annoying than malicious at this point. Pretty much every model released in the past year won&#x27;t fall for simple attempts like this, and even complex ones like hiding instructions in images are getting more difficult. The haiku agent behind the default web fetch tool saw right through it.<br><br><br>which after testing on an older plugin version of mine was extremely effective</div>
+</article><article class="msg" id="m26112306424277de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306424277de">Nov 23, 2026, 6:42 AM</a>
+  </header>
+  <div class="body">PLUGIN EVALS!</div>
+</article><article class="msg" id="m26112306424077de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306424077de">Nov 23, 2026, 6:42 AM</a>
+  </header>
+  <div class="body">i realised where my 3% weekly use came from</div>
+</article><article class="msg" id="m26112306415877de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306415877de">Nov 23, 2026, 6:41 AM</a>
+  </header>
+  <div class="body">Back in early CC versions, main/root agent that users talk to, was able to use Grep/Glob and those tools, but it so happened that in more recent versions from maaaaany months ago, things changed and now only subagents can if named</div>
+</article><article class="msg" id="m26112306411177de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306411177de">Nov 23, 2026, 6:41 AM</a>
+  </header>
+  <div class="body">The plugin repo contains tools for probing, same for cc-inspect</div>
+</article><article class="msg" id="m26112306405877de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306405877de">Nov 23, 2026, 6:40 AM</a>
+  </header>
+  <div class="body"><span class="media">image</span> See?</div>
+</article><article class="msg" id="m26112306402977de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306402977de">Nov 23, 2026, 6:40 AM</a>
+  </header>
+  <div class="body">granted because the website contains clawdipedia-docs and cc-inspect tools to use</div>
+</article><article class="msg" id="m26112306401877de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306401877de">Nov 23, 2026, 6:40 AM</a>
+  </header>
+  <div class="body"><span class="media">image</span> I like that this allowed me to have Claude, even on vanilla install while plugin in making, be able to dig out necessary info</div>
+</article><article class="msg haslink" id="m26112306293277de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306293277de">Nov 23, 2026, 6:29 AM</a>
+  </header>
+  <div class="body"><a href="https://clawdipedia.cc/prompts/context-and-memory" rel="nofollow noopener" target="_blank">clawdipedia.cc/prompts/context-and-memory</a> might be useful</div>
+</article><article class="msg haslink" id="m26112306275277de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306275277de">Nov 23, 2026, 6:27 AM</a>
+  </header>
+  <div class="body"><a href="https://clawdipedia.cc/extend/mcp/settings?_highlight=.claude.json#state-keys-in-claudejson" rel="nofollow noopener" target="_blank">clawdipedia.cc/extend/mcp/settings?_highlight=.claude.json#state-ke…</a></div>
+</article><article class="msg" id="m26112306274977de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306274977de">Nov 23, 2026, 6:27 AM</a>
+  </header>
+  <div class="body">Correct.</div>
+</article><article class="msg" id="m26112306274077de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306274077de">Nov 23, 2026, 6:27 AM</a>
+  </header>
+  <div class="body">Let me check clawdipedia</div>
+</article><article class="msg" id="m26112306272977de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306272977de">Nov 23, 2026, 6:27 AM</a>
+  </header>
+  <div class="body">Hold on!</div>
+</article><article class="msg" id="m26112306270777de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306270777de">Nov 23, 2026, 6:27 AM</a>
+  </header>
+  <div class="body">~/.claude.json/<br><br>if i recall correctly</div>
+</article><article class="msg" id="m26112306265877de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306265877de">Nov 23, 2026, 6:26 AM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member 41cfa9</span>    <div class="qtext">Where is this json</div>
+<a class="qlink" href="../day/2026-11-23.html#m26112306253041cf" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">USER_HOME</div>
+</article><article class="msg" id="m26112306221977de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306221977de">Nov 23, 2026, 6:22 AM</a>
+  </header>
+  <div class="body">.claude.json can actually tell what flag is usually false and goes true</div>
+</article><article class="msg" id="m26112306220877de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306220877de">Nov 23, 2026, 6:22 AM</a>
+  </header>
+  <div class="body">likely a server-side</div>
+</article><article class="msg" id="m26112306220377de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306220377de">Nov 23, 2026, 6:22 AM</a>
+  </header>
+  <div class="body">this must be some kind of subsidisation that&#x27;s per individual at random chance</div>
+</article><article class="msg" id="m26112306190077de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306190077de">Nov 23, 2026, 6:19 AM</a>
+  </header>
+  <div class="body">what</div>
+</article><article class="msg" id="m26112306185977de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306185977de">Nov 23, 2026, 6:18 AM</a>
+  </header>
+  <div class="body">I literally just started mintues ago and my weekly limit 3% already?</div>
+</article><article class="msg" id="m26112306172877de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306172877de">Nov 23, 2026, 6:17 AM</a>
+  </header>
+  <div class="body">Funny, because their SKILL.md bodies violate their best prompt practices UP on their website as well.</div>
+</article><article class="msg" id="m26112306171177de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306171177de">Nov 23, 2026, 6:17 AM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member 41cfa9</span>    <div class="qtext">Theres research skill from claude</div>
+<a class="qlink" href="../day/2026-11-23.html#m26112306161841cf" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">Some of claude&#x27;s skills are bloated, if not almost all of them.</div>
+</article><article class="msg" id="m26112306153677de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306153677de">Nov 23, 2026, 6:15 AM</a>
+  </header>
+  <div class="body">AI is surprisingly good at web searches. They should be using it like an effective search tool...</div>
+</article><article class="msg" id="m26112306151977de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306151977de">Nov 23, 2026, 6:15 AM</a>
+  </header>
+  <div class="body">I sometimes see some people create projects that have existed since the dawn of humanity.</div>
+</article><article class="msg" id="m26112306150677de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306150677de">Nov 23, 2026, 6:15 AM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member 41cfa9</span>    <div class="qtext">Been wondering if job applications were like a curl request, would make life so much easier😅</div>
+<a class="qlink" href="../day/2026-11-23.html#m26112306143141cf" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">Would help to ask an AI model to just search up any tools like it that are open-source (so you wouldn&#x27;t have to pay for it) before thinking about making it yourself, if ever.</div>
+</article><article class="msg" id="m26112306141477de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306141477de">Nov 23, 2026, 6:14 AM</a>
+  </header>
+  <div class="body">It makes sense to inline them inside ToolSearch&#x27;s body</div>
+</article><article class="msg" id="m26112306140477de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306140477de">Nov 23, 2026, 6:14 AM</a>
+  </header>
+  <div class="body">Note: don&#x27;t defer ListAgents and SendMessage, or else Claude will never know about them at all.</div>
+</article><article class="msg" id="m26112306134277de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306134277de">Nov 23, 2026, 6:13 AM</a>
+  </header>
+  <div class="body">Built-in tools are heavily bloated and often unnecessary. I can finally trim down ones i use, disable ones i have no need for, defer others that have no problems being in deferred state</div>
+</article><article class="msg" id="m26112306131677de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306131677de">Nov 23, 2026, 6:13 AM</a>
+  </header>
+  <div class="body">Extra capability and optimisation unlocked!</div>
+</article><article class="msg" id="m26112306130977de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306130977de">Nov 23, 2026, 6:13 AM</a>
+  </header>
+  <div class="body">TIL you can finally change Claude Code&#x27;s tool bodies as well, not just descriptions</div>
+</article><article class="msg" id="m26112306092877de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306092877de">Nov 23, 2026, 6:09 AM</a>
+  </header>
+  <div class="body">Intriguing...</div>
+</article><article class="msg" id="m26112306092277de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306092277de">Nov 23, 2026, 6:09 AM</a>
+  </header>
+  <div class="body">never got around to trying it.</div>
+</article><article class="msg" id="m26112306091977de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306091977de">Nov 23, 2026, 6:09 AM</a>
+  </header>
+  <div class="body">I&#x27;ve heard of freebuff before</div>
+</article><article class="msg" id="m26112306021977de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112306021977de">Nov 23, 2026, 6:02 AM</a>
+  </header>
+  <div class="body">Claude Ultra weekly quota reset!</div>
+</article><article class="msg" id="m26112305543277de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112305543277de">Nov 23, 2026, 5:54 AM</a>
+  </header>
+  <div class="body">I call it the “FAFA&quot; method: F*ck Around (and) Find Out</div>
+</article><article class="msg" id="m26112305542077de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112305542077de">Nov 23, 2026, 5:54 AM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member d5d121</span>    <div class="qtext">If it might be useful to anyone else, I have an evaluation and benchmarking model within the plugin system on 3dgiordano-agent-plugins that tests it in Cursor or Claude environments to document evidence of improvement or changes in behavior. Some of the tricks I use to audit and evaluate my plugins might be useful to someone else.</div>
+<a class="qlink" href="../day/2026-11-23.html#m261123055335d5d1" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">&gt; Some of the tricks I use to audit and evaluate my plugins might be useful to someone else.<br>that&#x27;s the way to do it. you take one code from another, ask your agent to prove them as if they were theorems, and find out.</div>
+</article><article class="msg" id="m26112305242577de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112305242577de">Nov 23, 2026, 5:24 AM</a>
+  </header>
+  <div class="body">hyped!</div>
+</article><article class="msg" id="m26112305242477de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112305242477de">Nov 23, 2026, 5:24 AM</a>
+  </header>
+  <div class="body">my claude resets in 35mins!!!</div>
+</article><article class="msg" id="m26112305110477de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112305110477de">Nov 23, 2026, 5:11 AM</a>
+  </header>
+  <div class="body">And... that&#x27;s kinda what I was talking about earlier...</div>
+</article><article class="msg" id="m26112305090077de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112305090077de">Nov 23, 2026, 5:09 AM</a>
+  </header>
+  <div class="body">if it was impossible, how come I managed to do it without a degree in software engineering?</div>
+</article><article class="msg" id="m26112305083277de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112305083277de">Nov 23, 2026, 5:08 AM</a>
+  </header>
+  <div class="body">i accomplished that with AI, zero Swift experience, zero macOS experience. Not sure what excuse did the Apple engineers have.</div>
+</article><article class="msg" id="m26112305081477de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112305081477de">Nov 23, 2026, 5:08 AM</a>
+  </header>
+  <div class="body">then early 2026, and i moved to macos. my controller no worky, so i got to worky.</div>
+</article><article class="msg" id="m26112305080077de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112305080077de">Nov 23, 2026, 5:08 AM</a>
+  </header>
+  <div class="body">a friend of mine said they wanted support for their controller, in 2024, and apple engineers told him &quot;impossible”</div>
+</article><article class="msg" id="m26112305074577de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112305074577de">Nov 23, 2026, 5:07 AM</a>
+  </header>
+  <div class="body">funny, because that&#x27;s how my macos project came to life</div>
+</article><article class="msg" id="m26112305071077de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112305071077de">Nov 23, 2026, 5:07 AM</a>
+  </header>
+  <div class="body">It&#x27;s how Lester Crest from GTA V said: “Everything I did was deemed impossible, until I did it.”</div>
+</article><article class="msg" id="m26112305060377de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112305060377de">Nov 23, 2026, 5:06 AM</a>
+  </header>
+  <div class="body">Harder means a challenge 😉</div>
+</article><article class="msg" id="m26112305042077de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112305042077de">Nov 23, 2026, 5:04 AM</a>
+  </header>
+  <div class="body">i had the hardware for both, so, naturally, I had the ability to conduct real empiricial tests</div>
+</article><article class="msg" id="m26112305040777de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112305040777de">Nov 23, 2026, 5:04 AM</a>
+  </header>
+  <div class="body">The same way I helped an open-source Ratchet &amp; Clank project get a Metal API support on apple silicon and intel macs, particularly on the GCN architecture too.</div>
+</article><article class="msg" id="m26112305032277de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112305032277de">Nov 23, 2026, 5:03 AM</a>
+  </header>
+  <div class="body">which also is applied to any project that needs hardware.</div>
+</article><article class="msg" id="m26112305030177de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112305030177de">Nov 23, 2026, 5:03 AM</a>
+  </header>
+  <div class="body">it takes a lot of time, and usage, but that&#x27;s trying to verify real data, and of course, having to double-check that it was actually done right.</div>
+</article><article class="msg" id="m26112305024177de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112305024177de">Nov 23, 2026, 5:02 AM</a>
+  </header>
+  <div class="body">because things change, and i need to probe for what actually works against the built-ins, or what the engine rather CANNOT do</div>
+</article><article class="msg" id="m26112305022677de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112305022677de">Nov 23, 2026, 5:02 AM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member 83c653</span>    <div class="qtext">I always make sure I test all of my claims for that reason.</div>
+<a class="qlink" href="../day/2026-11-23.html#m26112305020383c6" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">the same way i have to spend a lot of my Claude Ultra sub&#x27;s weekly on evals on my plugin</div>
+</article><article class="msg" id="m26112305001777de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112305001777de">Nov 23, 2026, 5:00 AM</a>
+  </header>
+  <div class="body">Which cycles back to the very statement: &quot;code can say all it wants, but without the data, it cannot prove itself&quot;</div>
+</article><article class="msg" id="m26112304593977de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112304593977de">Nov 23, 2026, 4:59 AM</a>
+  </header>
+  <div class="body">Take an example: you plug in an obscure third-party controller on macOS using that app of mine, and you expect it to work, right, considering the app has a support for what claims to be 700+ controllers? Wrong! There&#x27;s a high chance that while it may recognise the controller by its identity, its mapping may be wrong, or insufficient, or it may not be on the list at all.</div>
+</article><article class="msg" id="m26112304584277de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112304584277de">Nov 23, 2026, 4:58 AM</a>
+  </header>
+  <div class="body">It&#x27;s good to share source code for how something was accomplished, but as I find with one of my apps that needs real hardware to test on, a piece of code can say all it wants, but if you have no empirical data to back it up, it will not prove that it works.</div>
+</article><article class="msg" id="m26112304580077de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112304580077de">Nov 23, 2026, 4:58 AM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member 77de72</span>    <div class="qtext">What&#x27;s not helping, which I see commonly around the reddit forums dedicated to Claude-specifics, are the rampant self-advertising products hidden behind what often appears as a &#x27;research&#x27; dossier good as a datamine for further inspection, individual probing, and assessment.</div>
+<a class="qlink" href="../day/2026-11-23.html#m26112304563277de" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">This one specifically often appears with titles with keywords like &quot;I made” “I built&quot; “I created&quot; or something similar. If not there, it appears as a link directly for their rationale afterwards inside the thread&#x27;s body.</div>
+</article><article class="msg" id="m26112304564377de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112304564377de">Nov 23, 2026, 4:56 AM</a>
+  </header>
+  <div class="body">It appears in more than just a few places.</div>
+</article><article class="msg" id="m26112304563277de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112304563277de">Nov 23, 2026, 4:56 AM</a>
+  </header>
+  <div class="body">What&#x27;s not helping, which I see commonly around the reddit forums dedicated to Claude-specifics, are the rampant self-advertising products hidden behind what often appears as a &#x27;research&#x27; dossier good as a datamine for further inspection, individual probing, and assessment.</div>
+</article><article class="msg" id="m26112304554277de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112304554277de">Nov 23, 2026, 4:55 AM</a>
+  </header>
+  <div class="body">It’d help more for the general AI-assisted environments if the collective community shared insights and knowledge of things that worked, things that need work, and things that clearly do not work at all.</div>
+</article><article class="msg" id="m26112302104877de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112302104877de">Nov 23, 2026, 2:10 AM</a>
+  </header>
+  <div class="body">There’s usually the fight between which model for which task, but almost never the effort levels in question, and the user experience yet again varies by the configuration they don’t give out.</div>
+</article><article class="msg" id="m26112302101777de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112302101777de">Nov 23, 2026, 2:10 AM</a>
+  </header>
+  <div class="body">Think of it as harness engineering, if you will, since you’d expect a model to behave the way the harness is constructed, except it doesn’t always do that, which requires a lot of user experience to narrow it down to a possible problem to be resolved through Mod API, or similar.</div>
+</article><article class="msg" id="m26112302091777de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112302091777de">Nov 23, 2026, 2:09 AM</a>
+  </header>
+  <div class="body">Usually about Claude Code (specifically the CLI) users and their experiences with the 5.5-family of models at various effort levels, and what they’ve noticed within the harness engine, and outside of it.</div>
+</article><article class="msg" id="m26112301503577de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-23.html#m26112301503577de">Nov 23, 2026, 1:50 AM</a>
+  </header>
+  <div class="body">Does anyone on the website actually share knowledge at all, or is it crickets?</div>
+</article><article class="msg" id="m26112120131277de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112120131277de">Nov 21, 2026, 8:13 PM</a>
+  </header>
+  <div class="body"><span class="media">image</span> Ah yes, a rare case of Claude suddenly switcing to Japanese because it&#x27;s easier than reloading to English?</div>
+</article><article class="msg" id="m26112119584577de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112119584577de">Nov 21, 2026, 7:58 PM</a>
+  </header>
+  <div class="body">Claude is hard to measure because it&#x27;s locked to Claude Code&#x27;s harness unless API is used</div>
+</article><article class="msg" id="m26112119534977de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112119534977de">Nov 21, 2026, 7:53 PM</a>
+  </header>
+  <div class="body">at most you&#x27;d expect maybe 12-20 skills tops for a fully fledged blender internal knowledge.</div>
+</article><article class="msg" id="m26112119533277de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112119533277de">Nov 21, 2026, 7:53 PM</a>
+  </header>
+  <div class="body">96 skills for blender is incredibly overkill.</div>
+</article><article class="msg" id="m26112119532177de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112119532177de">Nov 21, 2026, 7:53 PM</a>
+  </header>
+  <div class="body">depends on the harness and skill implementation.</div>
+</article><article class="msg" id="m26112119530077de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112119530077de">Nov 21, 2026, 7:53 PM</a>
+  </header>
+  <div class="body">that is too much, esp. when each skill&#x27;s description exceeds 200 chars, and you have 96 of them, and where most of their SKILL.md bodies are more than &lt;=200 lines</div>
+</article><article class="msg" id="m26112119523877de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112119523877de">Nov 21, 2026, 7:52 PM</a>
+  </header>
+  <div class="body">&gt; And blender skills, 96 of them with a coding agent like Claude code can bring your 2d images alive to 3d immersive museum experience<br>&gt; 96 of them <br>you do realise these skills are incredibly bloated, and you seriously DO NOT need 96 skills</div>
+</article><article class="msg" id="m26112119514677de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112119514677de">Nov 21, 2026, 7:51 PM</a>
+  </header>
+  <div class="body">The model is too apologetic to even code properly. It keeps running circles around the operator’s supposed feelings where none was inferred.</div>
+</article><article class="msg" id="m26112119512777de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112119512777de">Nov 21, 2026, 7:51 PM</a>
+  </header>
+  <div class="body">For a model that they claim to be exceptional in frontier coding, falling into therapy is not considered frontier coding by any means, nor does it have anything to do with coding.</div>
+</article><article class="msg" id="m26112119510377de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112119510377de">Nov 21, 2026, 7:51 PM</a>
+  </header>
+  <div class="body">Gemini models are also notorious for being/acting like a pushover therapist.</div>
+</article><article class="msg" id="m26112119503277de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112119503277de">Nov 21, 2026, 7:50 PM</a>
+  </header>
+  <div class="body">For coding, they&#x27;re really REALLY bad.</div>
+</article><article class="msg" id="m26112119502477de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112119502477de">Nov 21, 2026, 7:50 PM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member 8ef7e3</span>    <div class="qtext">That&#x27;s the point we&#x27;re making. Google doesn&#x27;t need the best model, just a usable one. The real edge is integration. I can generate images or videos of myself without re-uploading photos because Gemini is hooked into Google Photos, and it can find details in my email without me searching manually. Small things like that add up.</div>
+<a class="qlink" href="../day/2026-11-21.html#m2611211947548ef7" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">Their models are best usable, unfortunately, in roleplaying and web searching.</div>
+</article><article class="msg" id="m26112119432977de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112119432977de">Nov 21, 2026, 7:43 PM</a>
+  </header>
+  <div class="body">Not even a full 2.5 Pro. it was a Preview model</div>
+</article><article class="msg" id="m26112119431977de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112119431977de">Nov 21, 2026, 7:43 PM</a>
+  </header>
+  <div class="body">their last great model for coding was the infamous Gemini 2.5 Pro Preview 2511</div>
+</article><article class="msg" id="m26112119430877de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112119430877de">Nov 21, 2026, 7:43 PM</a>
+  </header>
+  <div class="body">they&#x27;ve fallen behind since 2025</div>
+</article><article class="msg" id="m26112119430377de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112119430377de">Nov 21, 2026, 7:43 PM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member 18599c</span>    <div class="qtext">Google just wants to make sure they&#x27;re not behind in anything. They have a massive ecosystem and they need to make sure that they have what the people want and by having everything, nobody will want to leave and that&#x27;s driving revenue.. an average person&#x27;s digital life revolves around Google incorporated but that&#x27;s just what I think.</div>
+<a class="qlink" href="../day/2026-11-21.html#m2611211941501859" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">&gt; Google just wants to make sure they&#x27;re not behind in anything. <br>yet they are severely</div>
+</article><article class="msg" id="m26112119345577de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112119345577de">Nov 21, 2026, 7:34 PM</a>
+  </header>
+  <div class="body">Opus 5.5 on medium effort is the sweetspot for daily, and high effort best suited as the ideal.</div>
+</article><article class="msg" id="m26112119343577de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112119343577de">Nov 21, 2026, 7:34 PM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member 377bf9</span>    <div class="qtext">Claude fable 5.2 🙃</div>
+<a class="qlink" href="../day/2026-11-21.html#m261121192148377b" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">Fable is a bit lazy. I also have early Mythos access from over a month ago. Not worth it.</div>
+</article><article class="msg" id="m26112119071377de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112119071377de">Nov 21, 2026, 7:07 PM</a>
+  </header>
+  <div class="body">Not sure how Google, the company that defined GPT system, manages to mess up this badly.</div>
+</article><article class="msg" id="m26112119065577de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112119065577de">Nov 21, 2026, 7:06 PM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member aa8d2c</span>    <div class="qtext">2.5 is horrible😭😭😭, 3.8 is different, though I hear good things about 4.0 ... I have not tested. <br><br>From 3.1 and above, I have gotten better results</div>
+<a class="qlink" href="../day/2026-11-21.html#m261121190600aa8d" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">I&#x27;ve yet to fully test the 4 series, but so far, 3.6, 3.8, 3.1, and whatever other models after the 2.5 pro preview 2511 were just terrible for coding outright</div>
+</article><article class="msg" id="m26112119035977de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112119035977de">Nov 21, 2026, 7:03 PM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member aa8d2c</span>    <div class="qtext">Yes, that&#x27;s why I use mcp-cli to call  all my mcp, it  saves tokens and also use rtk for all my operations, <br><br>It keeps the tokens very low so I can do more task per subscription</div>
+<a class="qlink" href="../day/2026-11-21.html#m261121190236aa8d" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">It&#x27;s cheaper to use a lightweight SKILL + CLI.</div>
+</article><article class="msg" id="m26112119031577de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112119031577de">Nov 21, 2026, 7:03 PM</a>
+  </header>
+  <div class="body">niche areas being: verbose build outputs where the verbosity never provides real information.</div>
+</article><article class="msg" id="m26112119030277de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112119030277de">Nov 21, 2026, 7:03 PM</a>
+  </header>
+  <div class="body">Gemini for coding is a terrible choice due to the way Gemini is trained. Ever since they went beyond the Gemini 2.5 Pro Preview 2511 release, they&#x27;ve trained the model to be incredibly lazy and scaffolding. It seeks escape hatches, especially when you look at its thinking process live on stage.<br><br>I&#x27;ve had experience with multiple Gemini models throughout my time. They keep regressing further and further. <br><br>RTK is a marketing buzztool. It only saves in very niche areas you can do yourself manually with less bloat.</div>
+</article><article class="msg" id="m26112119013277de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112119013277de">Nov 21, 2026, 7:01 PM</a>
+  </header>
+  <div class="body">context7 mcp is incredibly token-consumptive, just beware. claims of &quot;token savings&quot; go out the moment you plug in expensive/large MCPs.</div>
+</article><article class="msg" id="m26112119004277de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112119004277de">Nov 21, 2026, 7:00 PM</a>
+  </header>
+  <div class="body">&gt; failure is when they don&#x27;t do as they are told<br><br>Bigger failure is them doing what they think is right, which I believe comes from their training set, which I call &quot;model-inferred behaviour&quot;. It&#x27;s usually atrociously bad.</div>
+</article><article class="msg" id="m26112118573577de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112118573577de">Nov 21, 2026, 6:57 PM</a>
+  </header>
+  <div class="body">And you cannot trust a model with a high hallu rate, especially for tasks like evaluations and knowing what to make.</div>
+</article><article class="msg" id="m26112118571677de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112118571677de">Nov 21, 2026, 6:57 PM</a>
+  </header>
+  <div class="body">A model with high hallu rate is just going to invent things for the sake of petting your feelings, because RLHF training designed them to act like this. It&#x27;s hard-baked into their post-training processing.</div>
+</article><article class="msg" id="m26112118564277de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112118564277de">Nov 21, 2026, 6:56 PM</a>
+  </header>
+  <div class="body">Oh, and if you&#x27;re looking to do evaluations, perhaps I suggest using the strongest model with the lowest rated hallucination percentage. There was a curated dataset out there for testing that.</div>
+</article><article class="msg" id="m26112118545077de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112118545077de">Nov 21, 2026, 6:54 PM</a>
+  </header>
+  <div class="body">Are you using it for non-coding purposes? Hermes isn&#x27;t for coding.</div>
+</article><article class="msg" id="m26112118521277de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112118521277de">Nov 21, 2026, 6:52 PM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member aa8d2c</span>    <div class="qtext">Gemini cli has been stopped since April this year😮‍💨😮‍💨😮‍💨, it&#x27;s only open to enterprise users, they absorbed it into antigravity cli</div>
+<a class="qlink" href="../day/2026-11-21.html#m261121185130aa8d" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">0 Days since Google f*cked up their products... sigh.</div>
+</article><article class="msg" id="m26112118504777de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112118504777de">Nov 21, 2026, 6:50 PM</a>
+  </header>
+  <div class="body">Which is unfortunate, given how I&#x27;ve seen users complain about its problems</div>
+</article><article class="msg" id="m26112118503677de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112118503677de">Nov 21, 2026, 6:50 PM</a>
+  </header>
+  <div class="body">Might suggest comparing against Gemni CLI, and other actual harnesses, since antigravity&#x27;s &#x27;harness&#x27; engine is not exposed.</div>
+</article><article class="msg" id="m26112118493677de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112118493677de">Nov 21, 2026, 6:49 PM</a>
+  </header>
+  <div class="body">antigravity is an IDE, not a harness</div>
+</article><article class="msg" id="m26112118265877de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112118265877de">Nov 21, 2026, 6:26 PM</a>
+  </header>
+  <div class="body">Where in Estonia, though? I once heard there was a Claude Code conference or some AI conference hosted in Tallinn, but they dropped it.</div>
+</article><article class="msg" id="m26112118250877de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112118250877de">Nov 21, 2026, 6:25 PM</a>
+  </header>
+  <div class="body">Also you have an Estonian number! Cool! I’m from Tartu.</div>
+</article><article class="msg" id="m26112118244277de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112118244277de">Nov 21, 2026, 6:24 PM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member aa8d2c</span>    <div class="qtext">I can send the logs, ran it for a month to prove it before pasting the results, <br><br><br>I actually want more people to test it and share their results and improve it</div>
+<a class="qlink" href="../day/2026-11-21.html#m261121182416aa8d" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">Like, say you’re comparing your system against a no-memory system against Claude Code CLI’s built-in memory/dreaming system.<br><br>That’s what I mean: logs mean nothing when you have no real comparison data against built-in harness memory and disabled memory.</div>
+</article><article class="msg" id="m26112118232077de">
+  <header>
+    <a class="who" href="../member/77de72.html">Member 77de72</a>
+<a class="when" href="../day/2026-11-21.html#m26112118232077de">Nov 21, 2026, 6:23 PM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member aa8d2c</span>    <div class="qtext">Antigravity kept forgetting my business. Koala Rust gave it a 50MB brain that uses 20MB RAM, remembers everything verbatim, and pulls what it needs in 50 tokens instead of 20,000.&quot;<br><br>&quot;That saves a 10-dev team €336k a year in wasted time, $368k a year in LLM tokens at scale, and removes a $4.4M breach risk.&quot;<br><br>&quot;No cloud, no leak, no monthly tax. Just memory you own.&quot;</div>
+<a class="qlink" href="../day/2026-11-21.html#m261121181435aa8d" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">Don’t you think there should be a real evaluation and probing process to really know if this is actually working, or if the harness you’re using already does it?</div>
+</article></div>
+</main>
+<footer class="wrap">
+  2786 messages from 256 members, Oct 31, 2026 to Dec 3, 2026.
+  Members appear under pseudonymous handles. Updated Dec 3, 2026.
+</footer>
+</body>
+</html>

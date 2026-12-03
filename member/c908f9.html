@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Member c908f9 · AI Developers Lounge archive</title>
+<meta name="description" content="Searchable archive of the AI Developers Lounge WhatsApp group: messages, projects and links.">
+<link rel="stylesheet" href="../static/style.css">
+<!-- Cloudflare Web Analytics: counts visits, with no cookie and no fingerprint. A module
+     script is deferred, so it cannot delay the page; if blocked, the visit is not counted. -->
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "8d4d479e9e9f42e9955553c1af1a8297"}'></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html">AI Developers Lounge <span>archive</span></a>
+    <nav>
+      <a href="../index.html">Search</a>
+      <a href="../projects.html">Projects</a>
+      <a href="../days.html">Days</a>
+      <a href="../links.html">Links</a>
+      <a href="../members.html">Members</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+<h1>Member c908f9</h1>
+<p class="meta">1 message,
+  Nov 1, 2026.
+  <a href="../index.html?m=c908f9">Search their messages</a></p>
+<h2>Messages</h2>
+<div class="day">
+<article class="msg" id="m261101114458c908">
+  <header>
+    <a class="who" href="../member/c908f9.html">Member c908f9</a>
+<a class="when" href="../day/2026-11-01.html#m261101114458c908">Nov 1, 2026, 11:44 AM</a>
+  </header>
+  <blockquote class="quote linked">
+<span class="qwho">Member e0be4f</span>    <div class="qtext">Hey everyone 😃<br>I am Ashwin, currently architecting an engine to discover and classify sensitive data patterns (covering frameworks like GDPR, CCPA, plus regional IDs like Aadhaar, PAN, etc.) across various data sources.<br>​I’m running into a few technical design bottlenecks and would appreciate insights from anyone who has tackled this:<br>​Local Model Selection for Data Gen: I am on an Apple M4 Mac (24 GB unified memory). I want to run a local model via Ollama/llama.cpp to generate realistic synthetic benchmark data for sensitive entities. Which model (e.g., Llama 3.x 8B, Qwen 2.5 14B/7B, Mistral Nemo) yields the most structurally consistent synthetic PII/records without hallucinating broken formats?<br>​Scaling Data (from ~10 seed patterns to large scale): Simple few-shot prompting deteriorates fast when scaling volume - the outputs get repetitive or collapse in diversity. What pipelines or generation strategies (e.g., seed-based generative agents, token slot-filling, Faker + LLM hybrid) have you successfully used to scale up synthetic test datasets robustly?<br>​Pluggable &amp; Extensible Rule Engine: Rather than hardcoding logic, I want the pattern registry to be completely modular where any engineer can plug in custom regex, checksum validators (like Luhn or Verhoeff algorithms), or semantic NER layers on the fly. How are you designing your rule definitions (declarative YAML/JSON specs, pluggable Python classes, or an established framework like Microsoft Presidio)?</div>
+<a class="qlink" href="../day/2026-11-01.html#m261101104639e0be" title="Go to the quoted message">&uarr; go to message</a>  </blockquote>
+  <div class="body">Hey Ashwin!<br>Interesting project, Here&#x27;s what I&#x27;d suggest based on your requirements<br><br>Probably start with Qwen 2.5 7B. It offers a good balance between structured output and resource consumption on your M4. You can also try the 14B version if performance allows. Just make sure to add programmatic validation rather than relying entirely on the model for correct formats.<br><br>Instead of relying only on few-shot prompting, Go with a Faker + LLM approach. Faker can generate structurally valid data, while the LLM can introduce contextual variations and diversity Adding deduplication and validation checks will also help avoid repetitive or malformed records.<br><br>Have a look at Microsoft Presidio. It already has a pretty flexible recognizer architecture that supports custom regex patterns and NLP based detection you can combine declarative YAML/JSON configurations with custom python classes for other specialized rules.<br><br>I&#x27;d keep data generation, validation, and detection as separate modules</div>
+</article></div>
+</main>
+<footer class="wrap">
+  2786 messages from 256 members, Oct 31, 2026 to Dec 3, 2026.
+  Members appear under pseudonymous handles. Updated Dec 3, 2026.
+</footer>
+</body>
+</html>
